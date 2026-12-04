@@ -1,5 +1,6 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:4-12-2025[EDM_EX_4_1_Drawing__1_.pdf](https://github.com/user-attachments/files/35846949/EDM_EX_4_1_Drawing__1_.pdf)
+
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -41,6 +42,9 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
+[EDM_EX_4_1_Drawing__1_.pdf](https://github.com/user-attachments/files/35846992/EDM_EX_4_1_Drawing__1_.pdf)
+<img width="1045" height="743" alt="image" src="https://github.com/user-attachments/assets/9727018c-0c65-4b37-a7ab-00f3719cc955" />
+
 
 ## RESULT:
 
