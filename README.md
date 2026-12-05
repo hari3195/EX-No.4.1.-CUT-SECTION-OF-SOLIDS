@@ -1,6 +1,6 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:4-12-2025[EDM_EX_4_1_Drawing__1_.pdf](https://github.com/user-attachments/files/35846949/EDM_EX_4_1_Drawing__1_.pdf)
-
+## NAME:Harikaran S
+## DATE:15-10-2026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
